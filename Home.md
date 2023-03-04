@@ -8,10 +8,3 @@
  
 * [Base Building](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Building)
 * [Base Raiding](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Raiding)
-
-### Vehicles
-
-* [Vehicle Support](https://github.com/GerNightmareGaming/GerNightmareGaming-DayZ/wiki/Vehicle-Support)
-* [Vehicles](https://github.com/GerNightmareGaming/GerNightmareGaming-DayZ/wiki/Vehicles)
-
-### Events
