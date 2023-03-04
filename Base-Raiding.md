@@ -1,1 +1,1 @@
-test
+# Base Raiding ist in jeglichen formen (Glitching, bugusing, etc) Nicht gestattet und wird schwere Konsequenzen mit sich ziehen.
