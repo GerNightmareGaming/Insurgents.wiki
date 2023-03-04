@@ -4,7 +4,7 @@
 
 # Contents
 
-### Bases
+### Base Infos
  
 * [Base Building](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Building)
 * [Base Raiding](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Raiding)
