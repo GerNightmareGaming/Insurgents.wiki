@@ -6,7 +6,7 @@
 
 ### Bases
  
-* [Base Building][Base](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Building)
+* [Base Building](https://github.com/GerNightmareGaming/Insurgents/wiki/Base-Building)
 * [Base Raiding](https://github.com/GerNightmareGaming/GerNightmareGaming-DayZ/wiki/Base-Raiding)
 
 ### Vehicles
